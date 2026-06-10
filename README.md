@@ -24,7 +24,7 @@ Para instalar el Sistema Requieres Apache+PHP+MySQL o tener instalado el XAMPP/L
 5. Los datos de usuario por default son:
     Usuario: admin
     Password: admin
-6. DIsfrutar el sistema
+6. Utilizar el sistema
 
 ## Mas informacion
 Encuentra mas informacion, instrucciones y demos en el siguiente link.
